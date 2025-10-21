@@ -1,0 +1,195 @@
+
+
+.left-side {
+  background-color: #327ae7; 
+  height: 100vh;
+}
+
+.right-side {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+}
+
+.login-card {
+
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.book {
+    border-radius: 5%;
+    background-color: aqua;
+    width: "20%";
+}
+
+.login-input {
+    background-color: rgb(241, 237, 237) !important;
+    padding: 3% !important;
+}
+.submit{
+    padding: 3% !important;
+}
+.bottom {
+  text-align: center;
+
+}
+
+.bottom .signup-link {
+  color: #007bff;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.bottom .signup-link:hover {
+  text-decoration: underline;
+}
+
+.carousel-card {
+  text-align: center;
+  padding: 0 20px;
+}
+
+.carousel-card-title {
+  font-weight: 700; 
+  font-size: 24px;  
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.carousel-card-description {
+  font-weight: 400; 
+  font-size: 16px;  
+  color: #fff;
+}
+
+
+
+
+
+
+
+
+.floating-img {
+  position: absolute;
+  
+  object-fit: cover;
+  border-radius: 12px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+
+.float1 {
+  animation: floatZone1 10s ease-in-out infinite alternate;
+  width: 150px;
+  height: 100px;
+}
+.float2 {
+  animation: floatZone2 12s ease-in-out infinite alternate;
+   width: 120px;
+  height: 100px;
+}
+.float3 {
+  animation: floatZone3 11s ease-in-out infinite alternate;
+   width: 80px;
+  height: 100px;
+}
+
+
+
+@keyframes floatZone1 {
+  0%   { transform: translate(-50%, -50%) translate(-120px, -120px); }
+  25%  { transform: translate(-50%, -50%) translate(-90px, -150px); }
+  50%  { transform: translate(-50%, -50%) translate(-150px, -90px); }
+  75%  { transform: translate(-50%, -50%) translate(-110px, -140px); }
+  100% { transform: translate(-50%, -50%) translate(-120px, -120px); }
+}
+
+@keyframes floatZone2 {
+  0%   { transform: translate(-50%, -50%) translate(120px, -100px); }
+  25%  { transform: translate(-50%, -50%) translate(150px, -80px); }
+  50%  { transform: translate(-50%, -50%) translate(140px, -130px); }
+  75%  { transform: translate(-50%, -50%) translate(110px, -150px); }
+  100% { transform: translate(-50%, -50%) translate(120px, -100px); }
+}
+
+@keyframes floatZone3 {
+  0%   { transform: translate(-50%, -50%) translate(0px, 140px); }
+  25%  { transform: translate(-50%, -50%) translate(-30px, 160px); }
+  50%  { transform: translate(-50%, -50%) translate(30px, 180px); }
+  75%  { transform: translate(-50%, -50%) translate(10px, 130px); }
+  100% { transform: translate(-50%, -50%) translate(0px, 140px); }
+}
+
+
+.floating-img1 {
+  position: absolute;
+  object-fit: cover;
+  border-radius: 12px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Existing 3 floats */
+.float11 {
+  animation: floatZone11 10s ease-in-out infinite alternate;
+  width: 150px;
+  height: 100px;
+}
+.float21 {
+  animation: floatZone21 12s ease-in-out infinite alternate;
+  width: 120px;
+  height: 100px;
+}
+.float31 {
+  animation: floatZone31 11s ease-in-out infinite alternate;
+  width: 80px;
+  height: 100px;
+}
+
+/* New 4th image float */
+.float41 {
+  animation: floatZone41 13s ease-in-out infinite alternate;
+  width: 100px;
+  height: 100px;
+}
+
+/* Keyframes for existing 3 */
+@keyframes floatZone11 {
+  0%   { transform: translate(-50%, -50%) translate(-120px, -120px); }
+  25%  { transform: translate(-50%, -50%) translate(-90px, -150px); }
+  50%  { transform: translate(-50%, -50%) translate(-150px, -90px); }
+  75%  { transform: translate(-50%, -50%) translate(-110px, -140px); }
+  100% { transform: translate(-50%, -50%) translate(-120px, -120px); }
+}
+
+@keyframes floatZone21 {
+  0%   { transform: translate(-50%, -50%) translate(120px, -100px); }
+  25%  { transform: translate(-50%, -50%) translate(150px, -80px); }
+  50%  { transform: translate(-50%, -50%) translate(140px, -130px); }
+  75%  { transform: translate(-50%, -50%) translate(110px, -150px); }
+  100% { transform: translate(-50%, -50%) translate(120px, -100px); }
+}
+
+@keyframes floatZone31 {
+  0%   { transform: translate(-50%, -50%) translate(0px, 140px); }
+  25%  { transform: translate(-50%, -50%) translate(-30px, 160px); }
+  50%  { transform: translate(-50%, -50%) translate(30px, 180px); }
+  75%  { transform: translate(-50%, -50%) translate(10px, 130px); }
+  100% { transform: translate(-50%, -50%) translate(0px, 140px); }
+}
+
+/* New 4th image animation */
+@keyframes floatZone41 {
+  0%   { transform: translate(-50%, -50%) translate(-140px, 60px); }
+  25%  { transform: translate(-50%, -50%) translate(-100px, 90px); }
+  50%  { transform: translate(-50%, -50%) translate(-120px, 120px); }
+  75%  { transform: translate(-50%, -50%) translate(-160px, 100px); }
+  100% { transform: translate(-50%, -50%) translate(-140px, 60px); }
+}
